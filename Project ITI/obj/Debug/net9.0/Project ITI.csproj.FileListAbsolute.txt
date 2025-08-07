@@ -1,0 +1,229 @@
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\appsettings.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.staticwebassets.runtime.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.staticwebassets.endpoints.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.exe
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.deps.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.runtimeconfig.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Project ITI.pdb
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.csproj.AssemblyReference.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.AssemblyInfoInputs.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.AssemblyInfo.cs
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.csproj.CoreCompileInputs.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.RazorAssemblyInfo.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.RazorAssemblyInfo.cs
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\scopedcss\bundle\Project ITI.styles.css
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\scopedcss\projectbundle\Project ITI.bundle.scp.css
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\eobha1gt4q-b9sayid5wm.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\ezfe18yyo1-61n19gt1b8.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\9zc6zot9ln-xtxxf3hu2r.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\ibln7h5m1a-bqjiyaj88i.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\d8oy3xmi2y-c2jlpeoesf.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\9dy33pj79c-erw9l3u2r3.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\692it9ga67-aexeepp0ev.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\l4elp22sid-d7shbmvgxk.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\1rd1zd25b6-ausgxo2sd3.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\1b0lv3iw0n-k8d9w2qqmf.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\vy1v6xtjvl-cosvhxvwiu.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\nie5wvndk6-ub07r2b239.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\smpwzzbyso-fvhpjtyr6v.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\5ztwlkcm0b-b7pk76d08c.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\nsl4fqmext-fsbi9cje9m.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\ley00fmv0o-rzd6atqjts.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\nuombfy9br-ee0r1s7dh0.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\a4tghronsz-dxx9fxp4il.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\3xdlj9xto4-jd9uben2k1.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\qmnzmj6i1j-khv3u5hwcm.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\gaepkb3y6s-r4e9w2rdcm.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\j5ub6cyv7y-lcd1t2u6c8.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\xrfu4qae68-c2oey78nd0.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\uxxfrpeogz-tdbxkamptv.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\sxx95uolyx-j5mq2jizvt.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\inlavj0q1o-06098lyss8.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\9z25vidcll-nvvlpmu67g.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\b0ds7pxmbd-s35ty4nyc5.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\lzo6t7ejue-pj5nd1wqec.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\c920sk7ozs-46ein0sx1k.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\p46gnglwdz-v0zj4ognzu.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\udvys3cqvw-37tfw0ft22.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\x30tv1aq03-hrwsygsryq.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\wv5oro87y2-pk9g2wxc8p.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\fx3auegpth-ft3s53vfgj.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\oejoyfs2py-6cfz1n2cew.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\ir09990t8h-6pdc2jztkx.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\jtu21u2d8y-493y06b0oq.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\jcjbh0skz6-iovd86k7lj.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\mxzkqhgrqq-vr1egmr9el.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\309b99pyyp-kbrnm935zg.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\yv0ka4sal6-jj8uyg4cgr.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\39d5gbi62j-y7v9cxd14o.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\etqrdcmtmb-notf2xhcfb.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\qi7se4fa6a-h1s4sie4z3.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\af1j8a1bmg-63fj8s7r0e.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\2l8ohov4nt-0j3bgjxly4.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\gylxyholvv-47otxtyo56.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\7wdbeo3j1j-4v8eqarkd7.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\pe11tuzw85-356vix0kms.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\byeq0t55nh-83jwlth58m.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\yu841dm68x-mrlpezrjn3.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\hx5czpz78h-lzl9nlhx6b.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\ettow47nbp-ag7o75518u.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\84cyzx5jxn-x0q3zqp4vz.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\4jg5een154-0i3buxo5is.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\68jycnies8-o1o13a6vjx.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\gv396jj7vg-ttgo8qnofa.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\7zik9njyv4-2z0ns9nrw6.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\55buad3mi6-muycvpuwrr.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\fgb0fe3qga-87fc7y1x7t.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\jwq5x4qv0n-mlv21k5csn.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\8r4bp29po0-q8d84sqlrc.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\compressed\wk03gwb737-q8d84sqlrc.gz
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project .6A5CA5F3.Up2Date
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\refint\Project ITI.dll
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.pdb
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\Project ITI.genruntimeconfig.cache
+C:\Users\Dc\source\repos\Project ITI\Project ITI\obj\Debug\net9.0\ref\Project ITI.dll

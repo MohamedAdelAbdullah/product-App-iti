@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dc\\source\\repos\\Project ITI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\context\\companycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\context\\companycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|c:\\users\\dc\\source\\repos\\project iti\\project iti\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95E8DBEA-CAE0-4EC3-8213-3156E07F9E39}|Project ITI\\Project ITI.csproj|solutionrelative:project iti\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T12:01:41.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T22:00:47.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T21:59:28.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T21:58:21.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T21:57:38.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T15:00:02.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T14:57:41.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T14:56:29.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T14:55:36.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\User\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T14:26:59.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\User\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T14:23:51.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Project ITI\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwDIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:01:37.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Project ITI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAwCcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:00:50.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Project ITI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:00:21.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Project ITI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Project ITI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T13:54:18.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CompanyContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Context\\CompanyContext.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Context\\CompanyContext.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Context\\CompanyContext.cs",
+              "RelativeToolTip": "Project ITI\\Context\\CompanyContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:31:02.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\Product.cs",
+              "RelativeToolTip": "Project ITI\\Models\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:28:13.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\Category.cs",
+              "RelativeToolTip": "Project ITI\\Models\\Category.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:27:57.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Project ITI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dc\\source\\repos\\Project ITI\\Project ITI\\Models\\User.cs",
+              "RelativeToolTip": "Project ITI\\Models\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwB4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T13:27:06.481Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿@model Category
+
+<h2 class="text-success text-center">Category Details</h2>
+
+<div class="card mx-auto mt-4" style="width: 22rem;">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <h6 class="card-subtitle mb-2 text-muted">ID: @Model.CategoryId</h6>
+        <p class="card-text">@Model.Description</p>
+
+        <a asp-action="Index" class="btn btn-secondary mt-3">Back</a>
+    </div>
+</div>
